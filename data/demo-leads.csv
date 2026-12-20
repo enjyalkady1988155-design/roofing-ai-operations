@@ -1,0 +1,13 @@
+lead_id,name,phone,email,zip,service,urgency,source,source_detail,consent_status,consent_evidence,consent_at,owner,status,roof_age_years,insurance_claim,decision_maker,notes,created_at,next_followup_at
+L001,Demo Alice,555-010-1001,contact@example.com,75001,replacement,this_week,website_form,contact-form-v2 submission,proven,form-submission-1001,2026-12-19,owner-a,new,22,no,yes,Shingles curling wants quote,2026-12-19,2026-12-19
+L002,Demo Bob,555-010-1002,contact@example.com,75002,repair,this_month,inbound_call,recorded line ref,proven,call-rec-2002,2026-12-18,owner-a,new,12,no,yes,Small leak near vent,2026-12-18,2026-12-19
+L003,Demo Carol,555-010-1003,contact@example.com,75003,replacement,this_week,purchased_list,unknown vendor,unproven,,,owner-b,new,25,yes,yes,No consent proof on file,2026-12-19,
+L004,Demo Dan,555-010-1004,contact@example.com,75004,inspection,planning,website_form,contact-form-v2 submission,proven,form-submission-1004,2026-12-17,,new,8,no,no,Just browsing prices,2026-12-17,
+L005,Demo Erin,555-010-1005,contact@example.com,75005,repair,emergency,website_form,contact-form-v2 submission,proven,form-submission-1005,2026-12-19,owner-b,new,18,yes,yes,Active leak water pouring into kitchen,2026-12-19,2026-12-19
+L006,Demo Frank,555-010-1006,contact@example.com,75006,replacement,this_month,referral,referred by past customer Demo Z,proven,referral-note-6006,2026-12-15,owner-a,new,20,no,yes,Neighbor got new roof,2026-12-15,2026-12-19
+L007,Demo Alice Duplicate,+1 (555) 010-1001,contact@example.com,75001,replacement,this_week,website_form,contact-form-v2 submission,proven,form-submission-1007,2026-12-19,owner-a,new,22,no,yes,Same person submitted twice,2026-12-19,
+L008,Demo Grace,555-010-1008,contact@example.com,75008,gutter,planning,website_form,contact-form-v2 submission,proven,form-submission-1008,2026-12-10,,new,5,no,no,Gutter cleaning quote,2026-12-10,
+L009,Demo Henry,555-010-1009,contact@example.com,75009,repair,this_week,website_form,contact-form-v2 submission,opted_out,optout-msg-9009,2026-12-19,owner-b,new,15,no,yes,Replied STOP,2026-12-19,
+L010,Demo Ivy,555-010-1010,contact@example.com,75010,replacement,this_week,website_form,contact-form-v2 submission,proven,,2026-12-19,owner-a,new,21,no,yes,Evidence field left blank,2026-12-19,
+L011,Demo Jack,555-010-1011,contact@example.com,75011,repair,this_month,website_form,contact-form-v2 submission,proven,form-submission-1011,2026-12-19,owner-b,new,14,no,yes,Angry about prior contractor mentions attorney,2026-12-19,2026-12-19
+L012,Demo Kim,555-010-1012,contact@example.com,75012,inspection,unknown,walk_in,office visit log,proven,visit-log-1212,2026-12-01,,new,,no,,No urgency stated,2026-12-01,
